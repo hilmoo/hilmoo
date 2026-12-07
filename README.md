@@ -7,10 +7,9 @@
 
 **I build software and run my own servers.**
 
-[![Website](https://img.shields.io/badge/hilmo.dev-000000?style=for-the-badge&logo=astro&logoColor=white)](https://hilmo.dev)
+[![Website](https://img.shields.io/badge/hilmo.dev-000000?style=for-the-badge)](https://hilmo.dev)
 [![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=rss&logoColor=white)](https://hilmo.dev/blogs)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hilmi05/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hlmusyaffa@gmail.com)
 
 </div>
 
