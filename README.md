@@ -14,7 +14,7 @@
 
 ## About
 
-- 🎓 Information Engineering student at **Universitas Gadjah Mada**
+- 🎓 Undergraduate Information Engineering student at **Universitas Gadjah Mada**
 - 🖥️ Running a **k3s cluster on mini PCs** at home, [open-sourced here](https://github.com/hilmoo/homelab)
 - ⌨️ Mostly writing **Go**, **TypeScript** and a bit of **Rust**
 - ✍️ Writing about what I learn on [my blog](https://hilmo.dev/blogs)
