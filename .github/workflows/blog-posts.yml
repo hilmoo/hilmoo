@@ -17,6 +17,6 @@ jobs:
         with:
           feed_list: "https://hilmo.dev/rss.xml"
           max_post_count: 5
-          template: "$newline- [$title]($url) <sub>· $date</sub>"
+          template: "$newline- [$title]($url) — $date"
           date_format: "mmm d, yyyy"
           comment_tag_name: "BLOG-POST-LIST"
