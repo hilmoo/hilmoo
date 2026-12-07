@@ -30,7 +30,11 @@
 ## Latest posts
 
 <!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+- [The Chicken-and-Egg Problem of a Virtual Router, and How I Solved It](https://hilmo.dev/blogs/2026/chicken-and-egg-virtual-router/) <sub>· Nov 10, 2026</sub>
+- [How I Taught My Homelab to Self-Heal with an ESP32](https://hilmo.dev/blogs/2026/how-i-taught-my-homelab-to-self-heal-with-an-esp32/) <sub>· Apr 29, 2026</sub>
+- [Build a Backend With Golang - I](https://hilmo.dev/blogs/2026/golang-backend-1/) <sub>· Feb 12, 2026</sub>
+- [Developer Environment](https://hilmo.dev/blogs/2026/developer-environment/) <sub>· Feb 6, 2026</sub>
+- [Tailscale as a Docker Sidecar](https://hilmo.dev/blogs/2026/docker-sidecar/) <sub>· Feb 5, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 ## Activity
 
