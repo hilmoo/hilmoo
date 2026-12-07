@@ -21,12 +21,6 @@
 - ✍️ Writing about what I learn on [my blog](https://hilmo.dev/blogs)
 - 🔐 Interested in **cybersecurity** and **software engineering**
 
-## Tech I use
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,ts,rust,py,cs,react,vite,postgres,kubernetes,docker,githubactions,git&perline=6&theme=dark" alt="Tech stack" />
-</p>
-
 ## Latest posts
 
 <!-- BLOG-POST-LIST:START -->
