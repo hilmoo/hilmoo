@@ -1,6 +1,6 @@
 <div align="center">
   <picture>
-    <img src="logo/logo-animate.svg" height="90" alt="hilmoo logo" />
+    <img src="logo/logo-animate.svg" height="50" alt="hilmoo logo" />
   </picture>
 
 # Hilmi Musyaffa
